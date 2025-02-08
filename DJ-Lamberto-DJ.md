@@ -6,4 +6,4 @@
 (https://x.com/djlamberto/bio)
 (https://en.wikipedia.org/wiki/User:DJ_Lamberto_producer)
 (https://en.wikipedia.org/wiki/User:DJLambertodiscjockeys)
-(https://en.wikipedia.org/wiki/Draft:Dee_Jay_Lambert)
+(https://en.wikipedia.org/wiki/Draft:Dee_Jay_Lamberto)
