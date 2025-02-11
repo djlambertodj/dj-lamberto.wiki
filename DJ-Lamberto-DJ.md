@@ -4,6 +4,3 @@
 (https://djlamberto.jimdosite.com/)
 (https://upload.wikimedia.org/wikipedia/commons/a/a2/DeeJay_Lamberto.jpg)
 (https://x.com/djlamberto/bio)
-(https://en.wikipedia.org/wiki/User:DJ_Lamberto_producer)
-(https://en.wikipedia.org/wiki/User:DJLambertodiscjockeys)
-(https://en.wikipedia.org/wiki/Draft:Dee_Jay_Lamberto)
