@@ -2,6 +2,8 @@
 
 Biografia DJ Lamberto di genitori di origini Lombarde lavora come Fotomodello di moda successivamente Lamberto Comincia a fare il disc jockey.Inizia la sua carriera in diverse discoteche tra cui ilParadiso di Rimini,il Pascià,il Prince di Riccione ed altre ancora. Si trasferisce a Ibiza isole Baleari,Spagna e inizia a collaborare con djs di livello internazionale.Continua a lavorare presso le discoteche di Ibiza Spagna,in altri locali.Attualmente mi sono specializzato in Luxury events,Lounge Bar-Restaurant,Roof Garden,Resort,Beach Party,Party,Locali in Italia come in tutta Europa.
 ![DJ Lamberto](https://upload.wikimedia.org/wikipedia/commons/a/a2/DeeJay_Lamberto.jpg)
+![DJ Lamberto con cuffie](https://upload.wikimedia.org/wikipedia/commons/5/5d/DJ_Lamberto_con_cuffie.jpg)
+![DJ Lamberto djset](https://upload.wikimedia.org/wikipedia/commons/b/b8/DJ_Lamberto_djset.jpg)
 https://djlamberto.jimdosite.com/ https://djlamberto.jimdosite.com/biografia/
 https://www.youtube.com/@djlamberto
 https://x.com/djlamberto/bio
