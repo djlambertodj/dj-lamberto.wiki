@@ -6,6 +6,8 @@ Biografia DJ Lamberto di genitori di origini Lombarde lavora come Fotomodello di
 ![DeeJay Lamberto](https://github.com/user-attachments/assets/d4f0d8bd-18c1-4186-9c36-36c1b9b6f549)
 https://djlamberto.jimdosite.com/
 https://upload.wikimedia.org/wikipedia/commons/a/a2/DeeJay_Lamberto.jpg
+https://upload.wikimedia.org/wikipedia/commons/b/b8/DJ_Lamberto_djset.jpg
+https://upload.wikimedia.org/wikipedia/commons/5/5d/DJ_Lamberto_con_cuffie.jpg
 https://x.com/djlamberto/bio https://x.com/djlamberto https://musicbrainz.org/artist/cd16f2b6-c1b3-4436-81e0-5a54e67feeb8 https://www.youtube.com/@djlamberto 
 https://it.pinterest.com/djlambertodj/ 
 https://en.wikipedia.org/wiki/Draft:Dee_Jay_Lamberto https://scholar.google.com/citations?view_op=list_works&hl=it&hl=it&user=maoLpYIAAAAJ&sortby=title 
