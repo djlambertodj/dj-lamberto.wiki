@@ -1,7 +1,4 @@
-**DJ Lamberto è un dj,disc jockey,remixer internazionale specializzato in musica house dance music anni 70/80/90.** Nome di nascita Lamberto,cognome Mosca di sesso maschile,data di nascita nato a Torino il 25 agosto 1964 ,altezza 1,80 m,di nazionalità Italiana.lingue parlate italiano,inglese,occupazione DJ,Disc jockey,periodo inizio lavoro 1983,genere musicale disco dance,pop,deep house.
-
-Biografia DJ Lamberto di genitori di origini Lombarde lavora come Fotomodello di moda successivamente Lamberto Comincia a fare il disc jockey.Inizia la sua carriera in diverse discoteche tra cui ilParadiso di Rimini,il Pascià,il Prince di Riccione ed altre ancora. Si trasferisce a Ibiza isole Baleari,Spagna e inizia a collaborare con djs di livello internazionale.Continua a lavorare presso le discoteche di Ibiza Spagna,in altri locali.Attualmente mi sono specializzato in Luxury events,Lounge Bar-Restaurant,Roof Garden,Resort,Beach Party,Party,Locali in Italia come in tutta
-Europa.
+**DJ Lamberto** è un Disc jockey,remixer internazionale specializzato in musica house dance.Nome di nascita Lamberto,cognome Mosca,di sesso maschile,data di nascita nato il 25 agosto 1964 a Torino Italia,altezza 1,80 metri,di nazionalità Italiana.lingue parlate italiano,inglese,occupazione Disc jockey.Periodo inizio lavoro 1983,genere musicale disco dance,pop,deep house. Biografia DJ Lamberto di genitori di origini Lombarde lavora come Fotomodello di moda successivamente Lamberto Comincia a fare il disc jockey.Inizia la sua carriera in diverse discoteche tra cui ilParadiso di Rimini,il Pascià,il Prince di Riccione ed altre ancora. Si trasferisce a Ibiza isole Baleari,Spagna e inizia a collaborare con djs di livello internazionale.Continua a lavorare presso le discoteche di Ibiza Spagna,in altri locali.Attualmente mi sono specializzato in Luxury events,Lounge Bar-Restaurant,Roof Garden,Resort,Beach Party,Party,Locali in Italia come in tutta Europa.
 https://djlamberto.jimdosite.com/ https://djlamberto.jimdosite.com/biografia/
  https://www.youtube.com/@djlamberto  https://www.linkedin.com/in/djlamberto/ https://it.amazonforum.com/s/profile/0056Q00000BYZU3QAP?t=1739392471470
 https://musicbrainz.org/artist/cd16f2b6-c1b3-4436-81e0-5a54e67feeb8
@@ -26,4 +23,6 @@ https://github.com/djlambertodj/DJ-Lamberto
 ![640px-djlambertodj](https://github.com/user-attachments/assets/0cfa73bd-00a5-4889-a4c1-c6db01ff77e8)
 ![DeeJay Lamberto](https://github.com/user-attachments/assets/79f98570-bf48-4f58-8428-22c7284e1d8a)
 ![Djlamberto](https://github.com/user-attachments/assets/c0f1cb7b-27f0-4246-b0dc-5b38e538656a)
-
+https://www.imdb.com/it/name/nm17056081/?ref_=nv_sr_srsg_0_tt_1_nm_7_in_0_q_dj%2520lamberto
+https://www.1001tracklists.com/dashboard/contacts.html
+https://www.deezer.com/it/artist/306891201/biography
