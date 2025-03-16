@@ -13,7 +13,6 @@ https://www.threads.net/@djlambertodj
 https://www.reddit.com/user/djlambertodj/m/dj_lamberto/
 https://orcid.org/0009-0000-7549-8323
 https://www.linkedin.com/company/dj-lamberto-dj/
-https://commons.wikimedia.org/wiki/File:DJ_Lamberto_con_cuffie.jpg https://commons.wikimedia.org/wiki/File:DJ_Lamberto_djset.jpg https://it.wikipedia.org/wiki/File:DeeJay_Lamberto.jpg
 https://www.imdb.com/it/name/nm17056081/?ref_=nv_sr_srsg_0_tt_1_nm_7_in_0_q_dj%2520lamberto
 https://education.apple.com/discussion/250017224
 https://www.crunchbase.com/organization/djlamberto
