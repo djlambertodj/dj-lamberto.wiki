@@ -3,7 +3,6 @@ https://djlamberto.jimdosite.com/ https://djlamberto.jimdosite.com/biografia/
  https://www.youtube.com/@djlamberto  https://www.linkedin.com/in/djlamberto/
 https://www.instagram.com/djlambertodj/
 https://www.facebook.com/djlamberto
-https://www.crunchbase.com/person/lamberto-moscas
 https://www.flickr.com/people/djlamberto/
 https://www.tiktok.com/@djlambertodjs
 https://www.threads.net/@djlambertodj
