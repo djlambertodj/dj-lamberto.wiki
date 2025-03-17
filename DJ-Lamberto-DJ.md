@@ -1,7 +1,7 @@
 **DJ Lamberto **è un Disc jockey,remixer internazionale specializzato in musica house dance.Nome di nascita Lamberto,cognome Mosca,di sesso maschile,data di nascita nato il 25 agosto 1964 a Torino Italia,altezza 1,80 metri,di nazionalità Italiana.lingue parlate italiano,inglese,occupazione Disc jockey.Periodo inizio lavoro 1983,genere musicale disco dance,pop,deep house. Biografia DJ Lamberto di genitori di origini Lombarde lavora come Fotomodello di moda successivamente Lamberto Comincia a fare il disc jockey.Inizia la sua carriera in diverse discoteche tra cui ilParadiso di Rimini,il Pascià,il Prince di Riccione ed altre ancora. Si trasferisce a Ibiza isole Baleari,Spagna e inizia a collaborare con djs di livello internazionale.Continua a lavorare presso le discoteche di Ibiza Spagna,in altri locali.
 https://djlamberto.jimdosite.com/ https://djlamberto.jimdosite.com/biografia/
  https://www.youtube.com/@djlamberto  https://www.linkedin.com/in/djlamberto/ 
-https://www.instagram.com/djlambertodj/  https://en.wikipedia.org/wiki/Draft:Dee_Jay_Lamberto
+https://www.instagram.com/djlambertodj/ 
 https://www.facebook.com/djlamberto
 https://www.flickr.com/people/djlamberto/
 https://www.tiktok.com/@djlambertodjs
