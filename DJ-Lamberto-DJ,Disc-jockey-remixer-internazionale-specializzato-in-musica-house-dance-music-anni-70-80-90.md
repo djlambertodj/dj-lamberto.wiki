@@ -1,4 +1,4 @@
-**DJ Lamberto** è un Disc jockey,remixer internazionaleNome di nascita Lamberto,cognome Mosca,
+**DJ Lamberto** è un Disc jockey,remixer internazionale.Nome di nascita Lamberto,cognome Mosca,
 https://djlamberto.jimdosite.com/ https://djlamberto.jimdosite.com/biografia/
 https://www.linkedin.com/in/djlamberto/
 https://orcid.org/0009-0000-7549-8323
