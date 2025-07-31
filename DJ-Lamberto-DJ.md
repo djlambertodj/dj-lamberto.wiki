@@ -26,7 +26,7 @@ https://www.shazam.com/it-it/song/1814911026/look
 https://djlamberto.jimdosite.com/biografia/
 
 
-![640px-djlambertodj](https://github.com/user-attachments/assets/83ec90b3-9da8-424b-9b1e-add79e176949)
+![DJ Lamberto](https://github.com/user-attachments/assets/e09d953d-8640-471b-9ade-443dbfe3317c)
 ![dJ Lamberto djset](https://github.com/user-attachments/assets/a92dcfe3-02f8-422e-b9e0-107979ede9b3)
 ![dj lamberto giacca e cravatta intero](https://github.com/user-attachments/assets/ae695a50-2da1-41ee-86ed-a98157878262)
 ![DJ Lamberto in giacca e cravatta](https://github.com/user-attachments/assets/060ec632-b893-4bcf-84dd-07a4cd0d196d)
