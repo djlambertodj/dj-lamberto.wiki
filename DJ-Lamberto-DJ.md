@@ -29,3 +29,8 @@ https://djlamberto.jimdosite.com/biografia/
 ![640px-djlambertodj](https://github.com/user-attachments/assets/83ec90b3-9da8-424b-9b1e-add79e176949)
 ![DeeJay Lamberto](https://github.com/user-attachments/assets/5bdd291e-c567-42c1-a38a-8d4b1be2f694)
 ![dJ Lamberto djset](https://github.com/user-attachments/assets/a92dcfe3-02f8-422e-b9e0-107979ede9b3)
+![dj lamberto giacca e cravatta intero](https://github.com/user-attachments/assets/ae695a50-2da1-41ee-86ed-a98157878262)
+![DJ Lamberto in giacca e cravatta](https://github.com/user-attachments/assets/060ec632-b893-4bcf-84dd-07a4cd0d196d)
+![DJ Lamberto smoking 2](https://github.com/user-attachments/assets/01ba09a4-bcda-4f52-ad72-d6f6d3a1c1b0)
+![DJ Lamberto smoking con occhiali](https://github.com/user-attachments/assets/e7c613a0-e217-434d-ab4e-808f7914633c)
+
