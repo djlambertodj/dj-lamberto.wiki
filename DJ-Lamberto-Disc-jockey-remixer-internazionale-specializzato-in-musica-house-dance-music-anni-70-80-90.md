@@ -1,4 +1,4 @@
-DJ Lamberto è un Disc jockey e produttore discografico italiano di fama internazionale, considerato un pioniere nei generi house, soul, funk e disco. Con una carriera decennale, DJ Lamberto ha saputo fondere con successo sonorità classiche con le tendenze più innovative della club music, creando uno stile unico e riconoscibile. Ha portato la sua musica nei migliori club di Ibiza, capitale mondiale della vita notturna, dove i suoi dj set hanno portato migliaia di persone in pista grazie a selezioni raffinate, groove coinvolgenti e una profonda conoscenza della musica. Con una carriera artistica che lo ha visto collaborare con personaggi di spicco della scena internazionale, DJ Lamberto continua a essere un punto di riferimento per gli amanti della dance music più autentica e sofisticata.
+DJ Lamberto è un Disc jockey e produttore discografico italiano di fama internazionale considerato un pioniere nei generi house, soul, funk e disco con una carriera decennale
 https://djlamberto.jimdosite.com/ 
 https://www.instagram.com/djlambertodj/
 https://www.facebook.com/djlamberto
