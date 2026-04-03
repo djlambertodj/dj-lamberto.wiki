@@ -1,0 +1,2 @@
+DJ Lamberto nome d'arte di Lamberto Mosca è un Disc Jockey e produttore discografico, remixer italiano di fama internazionale, considerato uno dei pionieri della musica house, disco,soul e funk con una carriera decennale,portando il suo sound nei club più prestigiosi di Ibiza capitale mondiale della nightlife.
+[text](url)https://djlamberto.jimdosite.com/
