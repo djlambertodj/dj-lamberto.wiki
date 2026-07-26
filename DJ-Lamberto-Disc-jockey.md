@@ -1,4 +1,4 @@
-DJ Lamberto è un Disc jockey e produttore discografico italiano di fama internazionale considerato un pioniere nei generi house, soul, funk e disco con una carriera decennale
+DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, and record producer,remixer. Considered one of the pioneers of house, disco, soul, and funk music, his decades-long career has brought his sound to the most prestigious clubs in Ibiza, the world's nightlife capital.
 https://djlamberto.jimdosite.com/ 
 https://www.instagram.com/djlambertodj/
 https://www.facebook.com/djlamberto
