@@ -1,2 +1,5 @@
-DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, and record producer,remixer. Considered one of the pioneers of house, disco, soul, and funk music, his decades-long career has brought his sound to the most prestigious clubs in Ibiza, the world's nightlife capital.
-[DJ Lamberto](https://djlamberto.jimdosite.com/)
+DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, record producer, and remixer.
+
+https://djlamberto.jimdosite.com/
+https://www.imdb.com/it/name/nm17056081/
+https://www.youtube.com/djlamberto
