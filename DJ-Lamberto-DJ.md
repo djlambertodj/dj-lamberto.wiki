@@ -1,4 +1,4 @@
-DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, and record producer,remixer. Considered one of the pioneers of house, disco, soul, and funk music, his decades-long career has brought his sound to the most prestigious clubs in Ibiza, the world's nightlife capital.
+DJ Lamberto, stage name of Lamberto Mosca, is an internationally renowned Italian DJ, record producer, and remixer.
 https://djlamberto.jimdosite.com/ 
 https://www.instagram.com/djlambertodj/
 https://www.facebook.com/djlamberto
@@ -13,16 +13,13 @@ https://music.amazon.it/artists/B0DZHD3DV6/dj-lamberto
 https://music.apple.com/it/artist/dj-lamberto/1799543630
 https://www.bandsintown.com/a/13852506
 https://www.imdb.com/it/name/nm17056081/
-https://m.imdb.com/it/name/nm17056081/otherworks/?ref_=nm_pdt_wrk
 https://music.apple.com/it/album/look/1814911021?i=1814911026
 https://www.discogs.com/artist/16160233-djlamberto
 https://isni.org/isni/0000000523900797
-https://orcid.org/0009-0000-7549-8323
 https://www.shazam.com/it-it/album/1814911021/look-single
 https://music.amazon.it/albums/B0F8XF67L8
 https://www.shazam.com/it-it/artist/dj-lamberto/1799543630
 https://www.last.fm/music/DJ+Lamberto
-https://www.shazam.com/it-it/song/1814911026/look
 https://djlamberto.jimdosite.com/biografia/
 ![djlamberto con cuffie](https://github.com/user-attachments/assets/01d62023-9452-4354-aa43-d9a61c99275f)
 ![640px-djlambertodj](https://github.com/user-attachments/assets/3124619c-d842-4f20-954e-92abfec09dbe)
