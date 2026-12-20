@@ -1,23 +1,17 @@
-# DJ Lamberto (Lamberto Mosca)
+# DJ Lamberto
 
-* **Birthplace:** Asti, Italy
-* **Genres:** House, Garage House, Funk, Soul, Tech-House, Ambient
+* **Real Name:** Lamberto Mosca
+* **Origin:** Asti, Italy
+* **Genres:** House, Garage House, Funk, Tech-House, Ambient
 * **Label:** Eye Records
-<img width="900" height="649" alt="dj lamberto-disc-Jockey" src="https://github.com/user-attachments/assets/ae25a676-b3bd-4443-a5ea-eb68f196c24d" />
 
-## Career Summary
-Italian DJ, producer, and remixer active between Northern Italy, New York, and Ibiza. After starting in acting and modeling, he trained on Technics SL-1200 turntables in New York under the influence of Frankie Knuckles and Larry Levan. He held residencies at Vogue (Milan), Paradiso (Rimini), and Pacha (Riccione) before focusing on international club sets and soundtrack production.
+## Discography (2025–2026)
+* **2025 Singles:** *Dream*, *Look*, *Life*, *Night*, *Summer*
+* **2026 Singles:** *Beach*, *Sun* (cinematic thriller-horror series)
+* **Key Remixes:** Michael Jackson (*Liberian Girl*), Pet Shop Boys (*New York City Boy*), Madonna (*Give It 2 Me*)
 
-## Discography (2025–2026 Singles)
-* **2025:** *Dream*, *Look*, *Life*, *Night*, *Summer*
-* **2026:** *Beach*, *Sun* (cinematic thriller-horror series)
+## Official Links
 
-## Selected Remixes
-* **Michael Jackson** – *Liberian Girl* (Extended Dance Remix)
-* **Pet Shop Boys** – *New York City Boy* (Dance Mix)
-* **Madonna** – *Give It 2 Me* (Remix)
-
-## Official Profiles
 https://djlamberto.jimdosite.com/ 
 
 https://www.imdb.com/it/name/nm17056081/
