@@ -1,4 +1,5 @@
 # DJ Lamberto
+<img width="900" height="649" alt="dj lamberto-disc-Jockey" src="https://github.com/user-attachments/assets/ae25a676-b3bd-4443-a5ea-eb68f196c24d" />
 
 * **Real Name:** Lamberto Mosca
 * **Origin:** Asti, Italy
